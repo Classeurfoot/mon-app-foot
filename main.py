@@ -1213,12 +1213,12 @@ if st.session_state.page == 'accueil':
     <h3>Dans les autres cartons du Grenier…</h3>
     <div class="lgf-collections">
     <article><h4>📺 Archives vidéo multisports</h4>
-    Je propose aussi à la vente de nombreuses vidéos de rugby, de cyclisme, d’athlétisme, des Jeux olympiques et d’autres disciplines.</article>
+    Autre que le football, de nombreuses vidéos de rugby, de cyclisme, d’athlétisme, des Jeux olympiques et d’autres disciplines sont dsponibles. Demandez les listes.</article>
     <article><h4>📰 Anciens numéros de L’Équipe</h4>
-    Je vends de nombreux anciens numéros du journal <em>L’Équipe</em>. Demandez-moi le catalogue pour consulter les dates disponibles et les tarifs.</article>
+    Vous pouvez aussi retrouver d'anciens numéros du journal <em>L’Équipe</em>. Demandez le catalogue pour consulter les dates disponibles et les tarifs.</article>
     </div>
     <div class="lgf-contacts">
-    <span>Pour en savoir plus, contactez-moi sur Instagram ou par e-mail.</span>
+    <span>Pour en savoir plus, rendez-vous sur Instagram ou e-mail.</span>
     <a href="https://www.instagram.com/legrenierdufootball/" target="_blank" rel="noopener noreferrer">Instagram</a>
     <a href="mailto:legrenierdufootball@hotmail.com">E-mail</a>
     </div>
