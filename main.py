@@ -1200,6 +1200,31 @@ if st.session_state.page == 'accueil':
             
     st.write("---")
     
+    # Autres collections en vente sur la page d'accueil
+    st.markdown("""
+    <style>
+    .lgf-collections {display:flex;flex-wrap:wrap;gap:1rem}
+    .lgf-collections article {flex:1 1 270px;min-width:0;padding:1rem;border:1px solid #bca262;border-radius:12px;background:#1a1d23;color:#fafafa}
+    .lgf-collections article h4 {padding:0 0 .45rem;color:#efd292;font-size:1.12rem}
+    .lgf-contacts {display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.65rem;margin-top:1rem}
+    .lgf-contacts a {display:inline-block;padding:.55rem 1rem;border-radius:8px;background:#efd292;color:#191919!important;font-weight:600;text-decoration:none}
+    .lgf-contacts a:hover,.lgf-contacts a:focus-visible {background:#ffe5ac;text-decoration:underline}
+    </style>
+    <h3>Dans les autres cartons du Grenier…</h3>
+    <div class="lgf-collections">
+    <article><h4>📺 Archives vidéo multisports</h4>
+    Je propose aussi à la vente de nombreuses vidéos de rugby, de cyclisme, d’athlétisme, des Jeux olympiques et d’autres disciplines.</article>
+    <article><h4>📰 Anciens numéros de L’Équipe</h4>
+    Je vends de nombreux anciens numéros du journal <em>L’Équipe</em>. Demandez-moi le catalogue pour consulter les dates disponibles et les tarifs.</article>
+    </div>
+    <div class="lgf-contacts">
+    <span>Pour en savoir plus, contactez-moi sur Instagram ou par e-mail.</span>
+    <a href="https://www.instagram.com/legrenierdufootball/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="mailto:legrenierdufootball@hotmail.com">E-mail</a>
+    </div>
+    """, unsafe_allow_html=True)
+    st.write("---")
+
     with st.container(border=True):
         c_txt, c_btn = st.columns([3, 1])
         with c_txt:
