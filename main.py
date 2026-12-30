@@ -1213,7 +1213,7 @@ if st.session_state.page == 'accueil':
     <h3>Dans les autres cartons du Grenier…</h3>
     <div class="lgf-collections">
     <article><h4>📺 Archives vidéo multisports</h4>
-    Autre que le football, de nombreuses vidéos de rugby, de cyclisme, d’athlétisme, des Jeux olympiques et d’autres disciplines sont dsponibles. Demandez les listes.</article>
+    Autre que le football, de nombreuses vidéos de rugby, de cyclisme, d’athlétisme, de Jeux olympiques et d’autres disciplines sont disponibles. Vous pouvez demander les listes.</article>
     <article><h4>📰 Anciens numéros de L’Équipe</h4>
     Vous pouvez aussi retrouver d'anciens numéros du journal <em>L’Équipe</em>. Demandez le catalogue pour consulter les dates disponibles et les tarifs.</article>
     </div>
